@@ -4,13 +4,6 @@
 
 Dieses Repositorium begleitet eine Bachelorarbeit im Studienfach Musikwissenschaft, in der die harmonischen Strukturen populärer Salsa- und Bachata-Musik mithilfe computergestützter und statistischer Methoden untersucht werden.
 
-
-Abstract:
-
-Diese Arbeit untersucht die harmonischen Strukturen populärer Salsa- und Bachata-Songs und geht der Frage nach, in welchen Merkmalen sich die Akkordfolgen beider Genres unterscheiden. Hierzu wird eine korpusbasierte Analyse von jeweils 30 Songs pro Genre mit theoriegeleiteten Hypothesen durchgeführt. Die Akkordfolgen der kompletten Songs wurden manuell transkribiert und in transpositionsinvariante Sequenzen von Pitch-Class-Sets (PCS) umgewandelt. Auf dieser Grundlage wurden Verteilungen der PCS und ihrer Kardinalitäten, Übergangsintervalle, Quintdistanzen, N-Gramme sowie Netzwerke der häufigsten Akkordwechsel deskriptiv-statistisch verglichen. Anschließend wurden die Befunde um inferenzstatistische Signifikanztests und algorithmischer Genre-Klassifikation ergänzt.
-Dier Ergebnisse zeigen deutliche Genre-Unterschiede in der harmonischen Organisation der Akkordfolgen: Salsa-Songs sind durch eine höhere Akkorddichte, häufige Verwendung erweiterter Akkorde, jazztypische Akkordwechsel und häufige Bewegung entlang direkter Quintlinien geprägt. Bachata-Songs weisen eine stärkere Präsenz einfacher Dreiklänge auf, die Bewegungen der Basstöne verlaufen kleinschrittiger und einige harmonische Muster werden songübergreifend häufig wiederholt. Verschiedene Genre-Klassifikationsmodelle erreichen je nach Merkmal Genauigkeiten zwischen 70 % und 90 %. Bemerkenswert ist, dass die Unterschiede auch in einer auf Dreiklänge reduzierten, harmonischen Kernstruktur Bestand haben und sich die Song-Akkordfolgen auch dann noch größtenteils ihrem Genre zuordnen lassen. Die Befunde stützen die aufgestellten Hypothesen und die angewandte Methode ist auf weitere Korpora und Musikgenres übertragbar. 
-
-
 ## Forschungsziel
 
 Die Arbeit untersucht strukturelle Gemeinsamkeiten und Unterschiede zwischen den harmonischen Akkordfolgen von Salsa und Bachata. Im Mittelpunkt stehen Akkordqualitäten, Verteilungen von Pitch-Class-Sets, harmonische Übergänge und wiederkehrende Akkordmuster.
