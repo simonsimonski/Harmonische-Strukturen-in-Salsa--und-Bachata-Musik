@@ -15,7 +15,7 @@ und Bachata.
 | `year` | Erscheinungsjahr des Songs (Erstveröffentlichung) | Integer |
 | `bpm` | Tempo des Songs in Beats per Minute | Numerisch |
 | `key_val` | Song-Tonart | String |
-| `duration` | Songdauer aus der verwendeten Datenquelle | Numerisch |
+| `duration` | Songdauer im Format MM:SS | Numerisch |
 | `country` | Land der Veröffentlichung | String |
 | `chords` | Manuell transkribierte Akkordfolge des Songs | Integer |
 | `chord_count` | Anzahl der erfassten Akkorde | Integer |
