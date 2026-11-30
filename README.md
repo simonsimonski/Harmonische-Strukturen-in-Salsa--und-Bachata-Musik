@@ -2,7 +2,7 @@
 
 ### Korpusbasierte Analyse mithilfe mithilfe von Pitch-Class-Sets
 
-Dieses Repositorium begleitet eine Bachelorarbeit im Studienfach Musikwissenschaft, in der die harmonischen Strukturen populärer Salsa- und Bachata-Musik mithilfe computergestützter und statistischer Methoden untersucht werden.
+Dieses Repositorium begleitet meine Bachelorarbeit im Studienfach Musikwissenschaft, in der die harmonischen Strukturen populärer Salsa- und Bachata-Musik mithilfe computergestützter und statistischer Methoden untersucht werden.
 
 ## Forschungsziel
 
