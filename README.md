@@ -68,4 +68,4 @@ Die Ergebnisse sind daher als explorative Befunde innerhalb des untersuchten Kor
 Bei Fragen zur Methodik oder zur technischen Umsetzung können die Issues dieses GitHub-Repositories genutzt werden.
 Für weitere Fragen oder Anregungen:
 
-simonellinghoven@gmail.com
+simonellinghoven [at] gmail.com
