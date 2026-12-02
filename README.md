@@ -6,7 +6,7 @@ Dieses Repositorium begleitet meine Bachelorarbeit im Studienfach Musikwissensch
 
 ## Forschungsziel
 
-Die Arbeit untersucht strukturelle Gemeinsamkeiten und Unterschiede zwischen den harmonischen Akkordfolgen von Salsa und Bachata. Im Mittelpunkt stehen Akkordqualitäten, Verteilungen von Pitch-Class-Sets, harmonische Übergänge und wiederkehrende Akkordmuster.
+Die Arbeit untersucht strukturelle Gemeinsamkeiten und Unterschiede zwischen den Akkordfolgen von Salsa- und Bachata-Songs. Im Mittelpunkt stehen Akkordqualitäten, Verteilungen von Pitch-Class-Sets, harmonische Übergänge und wiederkehrende Akkordmuster.
 
 Die Untersuchung folgt einem explorativen, korpusbasierten Ansatz mit theoriegeleiteten Hypothesen und inferenzstatistischer Auswertung.
 
@@ -30,7 +30,7 @@ Die Analyse umfasst:
 - Visualisierungen von Übergangsnetzwerken
 - Songähnlichkeit und Genreklassifikation
 
-Die statistische Auswertung kombiniert deskriptive Statistik, Welch-t-Tests, Mann-Whitney-U-Tests, Effektstärken und Klassifikationsverfahren des maschinellen Lernens.
+Die statistische Auswertung kombiniert deskriptive Statistik, Welch-t-Tests, Mann-Whitney-U-Tests, Effektstärken und ML-Klassifikationsverfahren.
 
 ## Reproduzierbarkeit der Analysen
 
